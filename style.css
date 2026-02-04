@@ -1,32 +1,35 @@
 :root {
-  --pink: #f14e95;
-  --bg: #0a0a0a;
-  --shadow: 0 2px 2px rgb(0 0 0 / 0.5);
+  --gold: #d4af37;   /* emas elegan */
+  --black: #0a0a0a;  /* hitam pekat */
+  --white: #ffffff;  /* putih bersih */
+  --shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
 }
 
 body {
   font-size: 1.2rem;
   font-family: 'Work Sans', sans-serif;
+  background-color: var(--black);
+  color: var(--white);
   min-height: 4000px;
 }
 
+/* HERO */
 .hero::before {
   content: '';
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
   background-image: url(img/bg-prewed.jpg);
   background-size: cover;
   background-position: center;
   z-index: -1;
-  filter: grayscale();
+  filter: brightness(0.4);
 }
 
 .hero {
   position: relative;
   min-height: 100vh;
+  text-align: center;
 }
 
 .hero h1,
@@ -38,30 +41,37 @@ body {
 .hero h1 {
   font-family: 'Sacramento', cursive;
   font-size: 6rem;
+  color: var(--gold);
+  text-shadow: var(--shadow);
 }
 
 .hero h4 {
   font-size: 1.6rem;
+  color: var(--white);
 }
 
 .hero p {
   font-size: 1.4rem;
+  color: #ddd;
 }
 
 .hero a {
-  color: var(--pink);
-  background-color: white;
+  color: var(--black);
+  background-color: var(--gold);
+  padding: 0.8rem 1.6rem;
+  border-radius: 6px;
   box-shadow: var(--shadow);
+  transition: 0.3s ease;
 }
 
 .hero a:hover {
-  background-color: var(--pink);
-  color: white;
+  background-color: var(--white);
+  color: var(--gold);
 }
 
 .mynavbar {
-  background-color: rgba(255, 255, 255, 0.3) !important;
-  backdrop-filter: blur(4px);
+  background-color: rgba(0, 0, 0, 0.7) !important;
+  backdrop-filter: blur(6px);
 }
 
 .mynavbar .offcanvas {
@@ -73,10 +83,16 @@ body {
   font-family: 'Sacramento', cursive;
   font-size: 3.2rem;
   font-weight: bold;
+  color: var(--gold);
 }
 
 .mynavbar .nav-link {
   text-transform: uppercase;
+  color: var(--white);
+}
+
+.mynavbar .nav-link:hover {
+  color: var(--gold);
 }
 
 .home {
@@ -94,21 +110,22 @@ body {
 .gallery h2,
 .rsvp h2,
 .gifts h2 {
-  color: var(--pink);
+  color: var(--gold);
   font-family: 'Sacramento';
   font-size: 5rem;
   font-weight: bold;
+  text-align: center;
 }
 
 .home h3 {
-  color: #444;
+  color: #ffffff;
   font-size: 1.5rem;
   margin-bottom: 1rem;
 }
 
 .home p {
   font-size: 1.1rem;
-  color: #666;
+  color: #ffffff;
 }
 
 .home .couple {
@@ -139,12 +156,12 @@ body {
 
 .home .heart i {
   margin: auto;
-  color: var(--pink);
+  color: var(--gold);
 }
 
 .info {
-  background-color: var(--bg);
-  color: white;
+  background-color: var(--black);
+  color: var(--white);
   padding-top: 10rem;
   padding-bottom: 8rem;
 }
@@ -159,15 +176,16 @@ body {
 }
 
 .info .card {
-  background-color: rgba(255, 255, 255, 0.2) !important;
-  color: white !important;
-  border: 1px solid #999;
+  background-color: rgba(255, 255, 255, 0.05) !important;
+  color: var(--white) !important;
+  border: 1px solid var(--gold);
 }
 
 .info .card-header {
-  border-bottom: 1px solid #999;
+  border-bottom: 1px solid var(--gold);
   text-transform: uppercase;
   letter-spacing: 0.1rem;
+  color: var(--gold);
 }
 
 .info .card-body {
@@ -220,7 +238,7 @@ body {
   bottom: 0;
   position: absolute;
   width: 1px;
-  background-color: #ccc;
+  background-color: var(--gold);
   left: 50%;
 }
 
@@ -242,7 +260,7 @@ body {
 .timeline li .timeline-image {
   width: 160px;
   height: 160px;
-  background-color: #ccc;
+  border: 3px solid var(--gold);
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
@@ -255,11 +273,12 @@ body {
 .timeline li .timeline-panel {
   width: 40%;
   float: left;
-  border: 1px solid #ccc;
   padding: 2rem;
   position: relative;
   border-radius: 8px;
-  background-color: #fff;
+  background-color: var(--black);
+  color: var(--white);
+  border: 1px solid var(--gold);
 }
 
 .timeline li .timeline-panel::before {
@@ -309,47 +328,47 @@ body {
 }
 
 .rsvp {
-  background-color: var(--bg);
+  background-color: var(--black);
 }
 
 .rsvp h2 {
   font-size: 4.5rem;
+  color: var(--gold);
 }
 
-.rsvp p {
-  color: white;
-}
-
+.rsvp p,
 .rsvp form label {
-  color: white;
+  color: var(--white);
 }
 
 .rsvp button {
-  background-color: var(--pink);
-  color: white;
-  border: 1px solid var(--pink);
+  background-color: var(--gold);
+  color: var(--black);
+  border: 1px solid var(--gold);
+  transition: 0.3s ease;
 }
 
 .rsvp button:hover {
-  background-color: white;
-  color: var(--pink);
-  border: 1px solid white;
+  background-color: var(--white);
+  color: var(--gold);
+  border: 1px solid var(--white);
 }
 
 footer {
   padding: 3rem;
-  background-color: var(--pink);
-  color: white;
+  background-color: var(--black);
+  color: var(--white);
+  text-align: center;
 }
 
 footer a {
-  color: var(--bg);
+  color: var(--gold);
   font-weight: bold;
   text-decoration: none;
 }
 
 footer a:hover {
-  color: white;
+  color: var(--white);
 }
 
 footer li {
